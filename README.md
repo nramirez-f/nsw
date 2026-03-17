@@ -1,2 +1,1 @@
-# nsw
-Non Linear Shallow Water Equations
+# Non Linear Shallow Water Equations
